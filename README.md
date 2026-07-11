@@ -50,4 +50,5 @@ My personal archive of solved LeetCode and HackerRank challenges, showcasing pro
 32. 2026-06-03 (Wednesday): [LeetCode:Search Insert Position](https://leetcode.com/problems/search-insert-position/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](search_insert_position.py)
 33. 2026-06-11 (Thrusday): [LeetCode: Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](find_minimum_in_rotated_sorted_array.py)
 34. 2026-06-14 (Sunday): [LeetCode:  Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](search_in_rotated_sorted_array.py)
+35. 2026-07-11 (Saturday): [LeetCode: First Bad Version](https://leetcode.com/problems/first-bad-version/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](first_bad_version.py)
 ---
