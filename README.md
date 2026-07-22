@@ -51,4 +51,5 @@ My personal archive of solved LeetCode and HackerRank challenges, showcasing pro
 33. 2026-06-11 (Thrusday): [LeetCode: Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](find_minimum_in_rotated_sorted_array.py)
 34. 2026-06-14 (Sunday): [LeetCode:  Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](search_in_rotated_sorted_array.py)
 35. 2026-07-11 (Saturday): [LeetCode: First Bad Version](https://leetcode.com/problems/first-bad-version/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](first_bad_version.py)
+36. 2026-07-22 (Saturday): [LeetCode: Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/description/?envType=problem-list-v2&envId=binary-search) -> [Solution](capacity_to_ship_pacakages_within_d_days.py)
 ---
