@@ -56,4 +56,5 @@ My personal archive of solved LeetCode and HackerRank challenges, showcasing pro
 # Stack
 37. 2026-08-02 (Sunday): [LeetCode: Daily Temperatures](https://leetcode.com/problems/daily-temperatures/description/) -> [Solution](daily_temperatures.py)
 38. 2026-08-10 (Monday): [LeetCode: Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/description/) -> [Solution](next_greater_element_1.py)
+39. 2026-08-17 (Monday): [LeetCode: Online Stock Span](https://leetcode.com/problems/online-stock-span/description/) -> [Solution](online_stock_span.py)
 ---
