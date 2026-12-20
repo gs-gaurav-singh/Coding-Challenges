@@ -1,0 +1,12 @@
+class Solution:
+    def removeStars(self, s: str) -> str:
+        stack = []
+        
+        for start in range(len(s)):
+            if s[start] == "*":
+                if stack:
+                    stack.pop()
+            else:
+                stack.append(s[start])
+
+        return "".join(stack)
